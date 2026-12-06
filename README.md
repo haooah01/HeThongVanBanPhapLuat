@@ -7,18 +7,30 @@
 
 ---
 
-## Mục lục
+<a id="top"></a>
+## Mục lục & Bảng điều hướng nhanh (Navigation Matrix)
 
-1. [Tuyên bố cốt lõi & Nguyên tắc vận hành](#tuyên-bố-cốt-lõi--nguyên-tắc-vận-hành)
-2. [Phần I: Kiến trúc hệ thống 6 lớp (VLK-001)](#phần-i-kiến-trúc-hệ-thống-6-lớp-vlk-001)
-3. [Phần II: Hệ thống phân loại lĩnh vực & phân ngành pháp luật](#phần-ii-hệ-thống-phân-loại-lĩnh-vực--phân-ngành-pháp-luật)4. [Phần III: Hệ thống nguồn pháp lý & Kiểm chứng hiệu lực](#phần-iii-hệ-thống-nguồn-pháp-lý--kiểm-chứng-hiệu-lực)
-5. [Phần IV: Bộ máy phân tích quy định & Đồ thị quan hệ pháp luật](#phần-iv-bộ-máy-phân-tích-quy-định--đồ-thị-quan-hệ-pháp-luật)
-6. [Phần V: Lộ trình phổ cập 12 giai đoạn & Tiêu chuẩn hoàn thành phân hệ](#phần-v-lộ-trình-phổ-cập-12-giai-đoạn--tiêu-chuẩn-hoàn-thành-phân-hệ)
-7. [Phần VI: Kiến trúc dữ liệu chuẩn (40 cột GLICE + Bảng quan hệ VLK)](#phần-vi-kiến-trúc-dữ-liệu-chuẩn-40-cột-glice--bảng-quan-hệ-vlk)
-8. [Phần VII: Kiểm định chất lượng, Khởi động `LAW-000` & Trạng thái triển khai](#phần-vii-kiểm-định-chất-lượng-khởi-động-law-000--trạng-thái-triển-khai)
+### 1. Điều hướng theo Cấu trúc Kiến trúc (Phần I – VIII)
+
+| Phần | Nội dung trọng tâm | Truy cập nhanh |
+| :--- | :--- | :--- |
+| **00** | **Tuyên bố cốt lõi & Nguyên tắc vận hành** (6 năng lực cốt lõi, chuỗi suy luận chuẩn) | [Nhảy tới Mục 00](#core-principles) |
+| **I** | **Kiến trúc hệ thống 6 lớp (`VLK-001`)** (`L0` Foundation → `L5` Intelligence) | [Nhảy tới Phần I](#part-1) |
+| **II** | **Hệ thống phân loại lĩnh vực & phân ngành** (8 Cụm `A–H` · 57 Phân hệ chuyên biệt) | [Nhảy tới Phần II](#part-2) |
+| **III** | **Hệ thống nguồn pháp lý & Kiểm chứng hiệu lực** (Nguồn chính thức, 6 trạng thái hiệu lực) | [Nhảy tới Phần III](#part-3) |
+| **IV** | **Bộ máy phân tích quy định & Đồ thị quan hệ** (`Legal Rule Object`, `Knowledge Graph`) | [Nhảy tới Phần IV](#part-4) |
+| **V** | **Lộ trình phổ cập 12 giai đoạn & Tiêu chuẩn hoàn thành** (`Curriculum Engine`) | [Nhảy tới Phần V](#part-5) |
+| **VI** | **Kiến trúc dữ liệu chuẩn (`40 cột GLICE` + `VLK Tables`)** (`C01–C40`, `JSON Seed`) | [Nhảy tới Phần VI](#part-6) |
+| **VII** | **Kiểm định chất lượng, Khởi động `LAW-000` & Triển khai** (5 KPI, thứ tự ưu tiên) | [Nhảy tới Phần VII](#part-7) |
+| **VIII** | **Hai cơ chế vận hành cốt lõi** (Giải nghĩa từng dòng & Giao thức nhảy đa trục) | [Nhảy tới Phần VIII](#part-8) |
+
+### 2. Nhảy trực tiếp tới Cụm phân ngành pháp luật (Cluster Quick-Jump)
+
+> `[A. Nhà nước & Nền tảng](#cluster-a)` · `[B. Cá nhân & Xã hội](#cluster-b)` · `[C. Kinh tế & Tài sản](#cluster-c)` · `[D. Trật tự & Hình sự](#cluster-d)` · `[E. Công nghệ & Dữ liệu](#cluster-e)` · `[F. Tài nguyên & Phát triển](#cluster-f)` · `[G. Tư pháp & Tranh chấp](#cluster-g)` · `[H. Quốc tế & Đặc thù](#cluster-h)`
 
 ---
 
+<a id="core-principles"></a>
 ## Tuyên bố cốt lõi & Nguyên tắc vận hành
 
 Hệ thống được thiết kế để chuyển hóa văn bản pháp luật từ dạng liệt kê tĩnh sang **hệ thống tri thức vận hành có khả năng kiểm chứng**, đáp ứng 6 năng lực cốt lõi:
@@ -38,8 +50,11 @@ Mọi vấn đề pháp lý và tình huống tuân thủ phải được truy x
 
 Không kết luận hợp pháp hay vi phạm chỉ dựa trên tên gọi của hành vi; phải kiểm tra đầy đủ yếu tố cấu thành, hiệu lực, phạm vi và quy tắc áp dụng.
 
+`[↑ Về Mục lục](#top)` · `[→ Sang Phần I: Kiến trúc 6 lớp](#part-1)`
+
 ---
 
+<a id="part-1"></a>
 ## Phần I: Kiến trúc hệ thống 6 lớp (VLK-001)
 
 - **L0 — LEGAL FOUNDATION:** Hiến pháp, nguyên tắc pháp quyền, chủ quyền, quyền con người, quyền công dân.
@@ -49,12 +64,19 @@ Không kết luận hợp pháp hay vi phạm chỉ dựa trên tên gọi của
 - **L4 — LEGAL OPERATIONS:** Cơ quan có thẩm quyền, thủ tục, hồ sơ, thực thi, kiểm tra/giám sát và giải quyết tranh chấp.
 - **L5 — LEGAL INTELLIGENCE:** Phân tích tình huống, kiểm tra tính hợp pháp, đánh giá tuân thủ, kiểm chứng hiệu lực, quản trị rủi ro và cập nhật tri thức.
 
+`[↑ Về Mục lục](#top)` · `[→ Sang Phần II: Phân loại lĩnh vực](#part-2)`
+
 ---
 
+<a id="part-2"></a>
 ## Phần II: Hệ thống phân loại lĩnh vực & phân ngành pháp luật
 
-Hệ thống kết hợp cây phân loại chuyên sâu **8 cụm / 32+ phân hệ** (tối ưu cho pháp luật Việt Nam) với khả năng mở rộng đa tài phán (Global Jurisdiction).
+Hệ thống kết hợp cây phân loại chuyên sâu **8 cụm / 57 phân hệ** (tối ưu cho pháp luật Việt Nam) với khả năng mở rộng đa tài phán (Global Jurisdiction).
 
+**Chọn nhanh cụm cần nhảy tới:**  
+[Cụm A (`LAW-001`–`006`)](#cluster-a) | [Cụm B (`LAW-007`–`014`)](#cluster-b) | [Cụm C (`LAW-015`–`026`)](#cluster-c) | [Cụm D (`LAW-027`–`032`)](#cluster-d) | [Cụm E (`TECH-001`–`008`)](#cluster-e) | [Cụm F (`ENV-001`–`008`)](#cluster-f) | [Cụm G (`JUST-001`–`007`)](#cluster-g) | [Cụm H (`INT-001`–`006`)](#cluster-h)
+
+<a id="cluster-a"></a>
 ### A. Nhà nước và nền tảng pháp lý
 
 | Mã | Phân hệ | Nội dung trọng tâm |
@@ -66,6 +88,7 @@ Hệ thống kết hợp cây phân loại chuyên sâu **8 cụm / 32+ phân h�
 | `LAW-005` | Luật cán bộ, công chức, viên chức | Tuyển dụng, bổ nhiệm, nghĩa vụ, kỷ luật, trách nhiệm công vụ |
 | `LAW-006` | Luật bầu cử và dân chủ | Bầu cử, trưng cầu ý dân, quyền tham gia quản lý nhà nước |
 
+<a id="cluster-b"></a>
 ### B. Quyền cá nhân và quan hệ xã hội
 
 | Mã | Phân hệ | Nội dung trọng tâm |
@@ -79,6 +102,7 @@ Hệ thống kết hợp cây phân loại chuyên sâu **8 cụm / 32+ phân h�
 | `LAW-013` | Luật an sinh xã hội | Bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp, trợ cấp |
 | `LAW-014` | Luật giáo dục | Quyền học tập, hệ thống giáo dục, quản lý giáo dục |
 
+<a id="cluster-c"></a>
 ### C. Kinh tế, tài chính và tài sản
 
 | Mã | Phân hệ | Nội dung trọng tâm |
@@ -96,6 +120,7 @@ Hệ thống kết hợp cây phân loại chuyên sâu **8 cụm / 32+ phân h�
 | `LAW-025` | Luật đất đai | Quyền sử dụng đất, quy hoạch, giao đất, cho thuê đất, thu hồi, bồi thường |
 | `LAW-026` | Luật nhà ở và kinh doanh bất động sản | Sở hữu/phát triển nhà ở, dự án và giao dịch bất động sản |
 
+<a id="cluster-d"></a>
 ### D. Trật tự, an ninh và trách nhiệm pháp lý
 
 | Mã | Phân hệ | Nội dung trọng tâm |
@@ -107,6 +132,7 @@ Hệ thống kết hợp cây phân loại chuyên sâu **8 cụm / 32+ phân h�
 | `LAW-031` | Luật an ninh quốc gia | Bảo vệ an ninh chính trị, kinh tế, tư tưởng, văn hóa, xã hội |
 | `LAW-032` | Luật quốc phòng | Quốc phòng toàn dân, khu vực phòng thủ, nghĩa vụ quân sự |
 
+<a id="cluster-e"></a>
 ### E. Công nghệ, dữ liệu và sở hữu trí tuệ
 
 | Mã | Phân hệ | Nội dung trọng tâm |
@@ -120,6 +146,7 @@ Hệ thống kết hợp cây phân loại chuyên sâu **8 cụm / 32+ phân h�
 | `TECH-007` | Luật viễn thông | Hạ tầng mạng, dịch vụ viễn thông, tài nguyên viễn thông, quản lý thuê bao |
 | `TECH-008` | Luật xuất bản và báo chí | Hoạt động xuất bản, báo chí, phát thanh, truyền hình và thông tin điện tử |
 
+<a id="cluster-f"></a>
 ### F. Tài nguyên và phát triển
 
 | Mã | Phân hệ | Nội dung trọng tâm |
@@ -133,6 +160,7 @@ Hệ thống kết hợp cây phân loại chuyên sâu **8 cụm / 32+ phân h�
 | `ENV-007` | Luật giao thông vận tải | Đường bộ, đường sắt, hàng hải, hàng không và an toàn giao thông |
 | `ENV-008` | Luật nông nghiệp và thủy sản | Trồng trọt, chăn nuôi, lâm ngư nghiệp, thủy sản và an toàn thực phẩm |
 
+<a id="cluster-g"></a>
 ### G. Tư pháp và giải quyết tranh chấp
 
 | Mã | Phân hệ | Nội dung trọng tâm |
@@ -145,6 +173,7 @@ Hệ thống kết hợp cây phân loại chuyên sâu **8 cụm / 32+ phân h�
 | `JUST-006` | Trợ giúp pháp lý | Hỗ trợ pháp lý miễn phí cho người thuộc diện được trợ giúp |
 | `JUST-007` | Án lệ và thực tiễn xét xử | Lập luận xét xử, án lệ và hướng dẫn áp dụng thống nhất pháp luật |
 
+<a id="cluster-h"></a>
 ### H. Quan hệ quốc tế và lĩnh vực đặc thù
 
 | Mã | Phân hệ | Nội dung trọng tâm |
@@ -158,8 +187,11 @@ Hệ thống kết hợp cây phân loại chuyên sâu **8 cụm / 32+ phân h�
 
 > **Quy tắc phân loại:** Một số phân hệ là lĩnh vực nghiên cứu liên ngành (không nhất thiết tương ứng 1–1 với một đạo luật duy nhất). Một sự kiện thực tế có thể đồng thời chịu sự điều chỉnh của nhiều phân hệ.
 
+`[↑ Về Mục lục](#top)` · `[→ Sang Phần III: Nguồn & Hiệu lực](#part-3)` · `[→ Cơ chế Nhảy định vị](#mechanism-2)`
+
 ---
 
+<a id="part-3"></a>
 ## Phần III: Hệ thống nguồn pháp lý & Kiểm chứng hiệu lực
 
 ### 1. Phân loại nguồn & Giá trị sử dụng
@@ -197,6 +229,7 @@ Hệ thống kết hợp cây phân loại chuyên sâu **8 cụm / 32+ phân h�
 
 > **Lưu ý kiểm chứng bắt buộc:** Không sử dụng nguyên trạng một điều khoản của văn bản gốc nếu điều khoản đó đã được sửa đổi, bổ sung hoặc bãi bỏ bởi văn bản sau (ví dụ: đối chiếu phần sửa đổi của Luật `87/2025/QH15` khi đọc Luật `64/2025/QH15`).
 
+<a id="validity-states"></a>
 ### 4. Sáu trạng thái hiệu lực (`Validity Engine`)
 
 - `VALID` *(Còn hiệu lực)*: Đang có hiệu lực tại thời điểm kiểm tra.
@@ -225,10 +258,14 @@ Hệ thống kết hợp cây phân loại chuyên sâu **8 cụm / 32+ phân h�
 - Không áp dụng hồi tố khi không có căn cứ pháp luật cho phép.
 - Khi có xung đột văn bản, đối chiếu thẩm quyền, thứ bậc hiệu lực pháp lý, thời điểm ban hành, phạm vi điều chỉnh và nguyên tắc xử lý xung đột.
 
+`[↑ Về Mục lục](#top)` · `[→ Sang Phần IV: Bộ máy phân tích & Đồ thị](#part-4)`
+
 ---
 
+<a id="part-4"></a>
 ## Phần IV: Bộ máy phân tích quy định & Đồ thị quan hệ pháp luật
 
+<a id="legal-rule-object"></a>
 ### 1. Cấu trúc đối tượng quy định (`LEGAL RULE OBJECT`)
 
 Mỗi quy định (điều, khoản, điểm) được chuẩn hóa theo các trường:
@@ -258,8 +295,11 @@ Thay vì tách rời từng đạo luật, mô hình ánh xạ một chủ thể
 
 Các đồ thị tương tự áp dụng cho: Cá nhân, Hộ gia đình, Tổ chức tín dụng, Cơ quan nhà nước, Tổ chức xã hội, Nhà đầu tư, Chủ sở hữu tài sản, Chủ thể/bên xử lý dữ liệu, Chủ thể giao dịch xuyên biên giới.
 
+`[↑ Về Mục lục](#top)` · `[→ Sang Phần V: Lộ trình 12 giai đoạn](#part-5)`
+
 ---
 
+<a id="part-5"></a>
 ## Phần V: Lộ trình phổ cập 12 giai đoạn & Tiêu chuẩn hoàn thành phân hệ
 
 ### 1. Lộ trình 12 giai đoạn (`Curriculum Engine`)
@@ -296,10 +336,14 @@ Một phân hệ được coi là hoàn thành khi người học/hệ thống c
 - Xác định cơ quan có thẩm quyền, hậu quả pháp lý và cơ chế giải quyết.
 - Kiểm chứng hiệu lực văn bản tại thời điểm áp dụng và giải quyết được tình huống thực tế cơ bản.
 
+`[↑ Về Mục lục](#top)` · `[→ Sang Phần VI: Kiến trúc dữ liệu 40 cột](#part-6)`
+
 ---
 
+<a id="part-6"></a>
 ## Phần VI: Kiến trúc dữ liệu chuẩn (40 cột GLICE + Bảng quan hệ VLK)
 
+<a id="schema-40"></a>
 ### 1. Schema 40 cột chuẩn (`C01–C40` | Excel `A–AN`)
 
 | Cột | Excel | Trường dữ liệu (EN / VI) | Mô tả chuẩn hóa |
@@ -386,7 +430,7 @@ Một phân hệ được coi là hoàn thành khi người học/hệ thống c
       "87/2025/QH15"
     ],
     "consolidated_reference": "54/VBHN-VPQH",
-    "official_source": "https://vbpl.vn/"
+    "official_source": "[https://vbpl.vn/](https://vbpl.vn/)"
   },
   "verification": {
     "status": "VERIFIED",
@@ -395,81 +439,3 @@ Một phân hệ được coi là hoàn thành khi người học/hệ thống c
     "notes": "Bản ghi mẫu khởi tạo; cần đối chiếu từng điều khoản cụ thể và phần sửa đổi theo Luật 87/2025/QH15 trước khi áp dụng."
   }
 }
-```
-
----
-
-## Phần VII: Kiểm định chất lượng, Khởi động `LAW-000` & Trạng thái triển khai
-
-### 1. Năm chỉ số kiểm soát chất lượng
-
-| Chỉ số | Tiêu chuẩn vận hành |
-| :--- | :--- |
-| **Source Traceability** | Mỗi quy định truy xuất được nguồn gốc rõ ràng |
-| **Validity Verification** | Có trạng thái hiệu lực, mốc thời gian áp dụng và ngày kiểm chứng |
-| **Amendment Coverage** | Theo dõi đầy đủ lịch sử sửa đổi, bổ sung, thay thế, bãi bỏ |
-| **Legal Classification** | Gắn đúng lĩnh vực, phân ngành và đồ thị quan hệ |
-| **Application Accuracy** | Kết luận tình huống và tuân thủ có căn cứ, điều kiện và giới hạn rõ ràng |
-
-> **Nguyên tắc kiểm định:** Không đặt mục tiêu hoàn thiện 100% dữ liệu khi chưa có nguồn xác minh đầy đủ; mọi khoảng trống dữ liệu phải được gắn cờ (`UNVERIFIED` / thiếu dữ liệu) thay vì suy đoán.
-
-### 2. Khởi động Module nền tảng `LAW-000 · Legal Literacy`
-
-7 khái niệm nền tảng cần nắm vững trước khi đi sâu vào các phân hệ:
-1. Nhà nước
-2. Pháp luật
-3. Quy phạm pháp luật
-4. Quan hệ pháp luật
-5. Sự kiện pháp lý
-6. Vi phạm pháp luật
-7. Trách nhiệm pháp lý
-
-**Ví dụ áp dụng chuỗi vận hành (Cá nhân ký hợp đồng mua bán tài sản):**
-- **Sự kiện pháp lý:** Hai bên xác lập/thực hiện giao dịch mua bán tài sản.
-- **Chủ thể:** Bên mua, bên bán (và các bên liên quan nếu có).
-- **Quan hệ pháp luật:** Quan hệ dân sự (có thể giao thoa thương mại, đất đai, nhà ở tùy chủ thể và loại tài sản).
-- **Căn cứ pháp lý:** Quy định về giao dịch dân sự, hợp đồng, quyền sở hữu và luật chuyên ngành tương ứng.
-- **Điều kiện áp dụng:** Năng lực pháp luật/năng lực hành vi của chủ thể, quyền định đoạt tài sản, sự tự nguyện, mục đích/nội dung hợp pháp, hình thức giao dịch và điều kiện riêng của tài sản.
-- **Quyền & Nghĩa vụ:** Quyền yêu cầu giao tài sản/thanh toán; nghĩa vụ chuyển giao quyền sở hữu/tài sản và thanh toán đúng thỏa thuận.
-- **Hậu quả & Giải quyết tranh chấp:** Trách nhiệm do vi phạm nghĩa vụ, giao dịch vô hiệu hoặc bồi thường thiệt hại; giải quyết qua thương lượng, hòa giải, Tòa án hoặc Trọng tài (nếu đủ điều kiện).
-
-### 3. Trạng thái triển khai & Thứ tự thực hiện tiếp theo
-
-| Hạng mục | Trạng thái hiện tại |
-| :--- | :--- |
-| Kiến trúc tổng thể & phân loại ngành luật | Đã thống nhất cấu trúc khung |
-| Nguồn pháp lý nền tảng & cơ chế kiểm chứng hiệu lực | Đã xác lập quy trình & 6 trạng thái |
-| Kho dữ liệu toàn văn & phân tích từng điều khoản | Đang khởi tạo / chưa nhập đầy đủ |
-| Tự động cập nhật & cảnh báo thay đổi | Chưa triển khai |
-
-**Thứ tự triển khai ưu tiên:**
-1. Hoàn thiện tài liệu và bộ khung `LAW-000` (tư duy pháp lý, chuỗi suy luận, cách đọc điều khoản).
-2. Hoàn thiện `LAW-001` (Hiến pháp, cấu trúc quyền lực, quyền con người/quyền công dân).
-3. Hoàn thiện `LAW-002` & quy trình nguồn/hiệu lực (hệ thống văn bản, thẩm quyền, hiệu lực, sửa đổi/hợp nhất).
-4. Nạp dữ liệu hạt nhân theo schema 40 cột và quan hệ sửa đổi cho các phân hệ ưu tiên.
-5. Mở rộng dần sang toàn bộ các phân hệ còn lại và kiểm chứng liên tục.
-
-**Tiêu chí năng lực đầu ra:** Một người hoàn thành lộ trình và sử dụng hệ thống có thể tiếp cận một quy định/văn bản mới, xác định đối tượng và phạm vi điều chỉnh, kiểm tra hiệu lực, truy xuất quy định liên quan và giải thích cách áp dụng vào tình huống thực tế có căn cứ.
-
----
-
-## 3. Hai cơ chế nội tại: Trích xuất từng dòng dễ hiểu & Nhảy định vị trong cụm
-
-### Cơ chế 1: Trích xuất & Giải nghĩa từng dòng cho người thiếu hiểu biết pháp lý
-Dùng khi cần bóc tách từng dòng/đoạn quy định cụ thể để người không chuyên đọc hiểu chính xác mà không làm sai lệch ý nghĩa pháp lý:
-1. **Neo tọa độ chuẩn (`Locator`):** Xác định rõ `C06` (Số hiệu văn bản), `C16–C18` (Điều/Khoản/Điểm), `C19–C20` (Số trang/Số dòng nếu nguồn chính thức có đánh số ổn định; không có thì ghi `N/A`, không tự bịa số dòng).
-2. **Gắn cờ hiệu lực & kiểm chứng:** Hiển thị `C12` (`VALID`, `PARTIALLY_VALID`...) và `C38` (`VERIFIED`, `UNVERIFIED`...) ngay tại dòng trích xuất.
-3. **Bóc tách 4 lớp dễ hiểu (không suy diễn ngoài văn bản):**
-   - **Nguyên văn dòng/đoạn:** Trích đúng câu chữ cần xem.
-   - **Hiểu nôm na (Plain Language):** Diễn đạt lại bằng ngôn ngữ đời thường, giải thích thuật ngữ chuyên ngành nếu có.
-   - **Bạn cần chú ý gì (`C21–C23`, `C28–C30`):** Ai là đối tượng chịu tác động, được làm gì, bị cấm gì, có ngoại lệ nào không.
-   - **Nếu làm sai sẽ sao (`C31–C33`):** Chế tài, mức xử phạt hoặc hậu quả pháp lý và thủ tục/cơ quan liên quan.
-
-### Cơ chế 2: Nhảy đến vị trí luật trong cụm phân hệ (`Intra-Cluster Jump`)
-Dùng để di chuyển nhanh tới đúng điểm quy định nằm bên trong một cụm phân hệ (ví dụ cụm `A–H` ở Phần II):
-1. **Khóa ngữ cảnh cụm (`Cluster Anchor`):** Chọn cụm (`C03` Legal Domain) và phân hệ đích (`C04` Legal Subdomain, ví dụ `LAW-009`, `LAW-025`, `TECH-003`...).
-2. **Định vị điểm nhảy (`Jump Target`):** Nhảy trực tiếp theo đường dẫn:
-   `Cụm (A–H) → Phân hệ (Mã luật/lĩnh vực) → Văn bản (C06) → Vị trí điều khoản (C16 Điều / C17 Khoản / C18 Điểm)`
-3. **Chuyển nhanh trong cùng cụm (`Lateral & Relation Jump`):** Từ vị trí hiện tại, cho phép nhảy ngang sang:
-   - Các điều khoản/văn bản khác **cùng phân hệ** đang bổ sung hoặc hướng dẫn thi hành (`C35` / `legal_relations`).
-   - Các phân hệ khác **cùng cụm** có liên quan trực tiếp tới cùng sự kiện/hành vi.

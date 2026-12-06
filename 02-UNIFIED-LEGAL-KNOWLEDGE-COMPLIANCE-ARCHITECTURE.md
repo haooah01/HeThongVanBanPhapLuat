@@ -1,5 +1,6 @@
 # UNIFIED LEGAL KNOWLEDGE & COMPLIANCE ARCHITECTURE (VLK-001 · GLICE-0.1)
 
+**Author:** Trần Thế Hảo  
 **Document Status:** LOCKED SPECIFICATION (DRAFT v1.0.0)  
 **Structural Lock Date:** 2026-11-25  
 **Scope:** Vietnamese Legal Knowledge System (`VLK-001`) & Global Legal Intelligence Compliance Engine (`GLICE v0.1`)  

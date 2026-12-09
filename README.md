@@ -30,9 +30,43 @@ This project establishes a structured framework for **collecting, parsing, class
 
 | Document | Scope & Description |
 | :--- | :--- |
-| [**Unified Legal Knowledge & Compliance Architecture (`VLK-001` · `GLICE-0.1`)**](02-UNIFIED-LEGAL-KNOWLEDGE-COMPLIANCE-ARCHITECTURE.md) | System layers, legal taxonomy, source verification, legal-rule structure, curriculum, and canonical data schema. |
-| [**THH Legal Reference Intelligence System**](THH-Legal-Reference-Intelligence-System.md) | Workflow and quality standards for legal research, citation, and source verification. |
-| [**ULKIA-001 Civil Code 2015 Legal Analysis Demo**](ULKIA-001-Civil-Code-2015-Legal-Analysis-Demo.md) | Illustrative structured analysis using Vietnam's 2015 Civil Code. |
+| [**Unified Legal Knowledge & Compliance Architecture (`VLK-001` · `GLICE-0.1`)**](docs/architecture/VLK-001-GLICE-0.1-UNIFIED-ARCHITECTURE.md) | System layers, legal taxonomy, source verification, legal-rule structure, curriculum, and canonical data schema. |
+| [**THH Legal Intelligence Architecture**](docs/architecture/THH-LEGAL-INTELLIGENCE-ARCHITECTURE.md) | 12-layer verification engine and legal reasoning framework. |
+| [**THH Legal Reference Intelligence System**](docs/reference/THH-Legal-Reference-Intelligence-System.md) | Workflow and quality standards for legal research, citation, and source verification. |
+| [**ULKIA-001 Civil Code 2015 Legal Analysis Demo**](docs/demos/ULKIA-001-Civil-Code-2015-Legal-Analysis-Demo.md) | Illustrative structured analysis using Vietnam's 2015 Civil Code. |
+
+---
+
+## Repository Structure
+
+```text
+.
+├── README.md
+├── LICENSE
+├── docs/
+│   ├── architecture/
+│   │   ├── VLK-001-GLICE-0.1-UNIFIED-ARCHITECTURE.md
+│   │   └── THH-LEGAL-INTELLIGENCE-ARCHITECTURE.md
+│   ├── reference/
+│   │   └── THH-Legal-Reference-Intelligence-System.md
+│   ├── demos/
+│   │   └── ULKIA-001-Civil-Code-2015-Legal-Analysis-Demo.md
+│   └── research/
+│       ├── Vietnam-Startup-Legal-Fundraising-Trilingual-VI-EN-KO.md
+│       └── Unprocessed-version-Unedited-copy.md
+├── publications/
+│   ├── Executive-Summary.pdf
+│   ├── LEGAL-KNOWLEDGE-001-Legal-Framework-and-IT-Applications.docx
+│   ├── Volume-01-Articles-1-157-Civil-Law-Foundations-and-IT-Applications.docx
+│   └── Distribution-Lawyer-System-Normative-Hierarchy-Taxonomy.pdf
+└── assets/
+    ├── diagrams/
+    │   ├── Branched-Dimensions-XYZ.png
+    │   ├── Clarity-XYZ-Corner.png
+    │   └── Legal-Branching-Structure.png
+    └── data/
+        └── Legal-Intelligence-Discovery-Engine-v0.1-Colored.xls
+```
 
 ---
 

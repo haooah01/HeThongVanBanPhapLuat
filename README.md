@@ -32,6 +32,8 @@ This project establishes a structured framework for **collecting, parsing, class
 | :--- | :--- |
 | [**Unified Legal Knowledge & Compliance Architecture (`VLK-001` · `GLICE-0.1`)**](docs/architecture/VLK-001-GLICE-0.1-UNIFIED-ARCHITECTURE.md) | System layers, legal taxonomy, source verification, legal-rule structure, curriculum, and canonical data schema. |
 | [**THH Legal Intelligence Architecture**](docs/architecture/THH-LEGAL-INTELLIGENCE-ARCHITECTURE.md) | 12-layer verification engine and legal reasoning framework. |
+| [**THH Legal Intelligence Architecture — Vietnamese Edition**](docs/architecture/THH-LEGAL-INTELLIGENCE-ARCHITECTURE-VI.md) | Vietnamese edition of the legal intelligence architecture. |
+| [**THH Legal Intelligence Architecture — English Edition**](docs/architecture/THH-LEGAL-INTELLIGENCE-ARCHITECTURE-EN.md) | English edition of the legal intelligence architecture. |
 | [**THH Legal Reference Intelligence System**](docs/reference/THH-Legal-Reference-Intelligence-System.md) | Workflow and quality standards for legal research, citation, and source verification. |
 | [**ULKIA-001 Civil Code 2015 Legal Analysis Demo**](docs/demos/ULKIA-001-Civil-Code-2015-Legal-Analysis-Demo.md) | Illustrative structured analysis using Vietnam's 2015 Civil Code. |
 
@@ -46,7 +48,9 @@ This project establishes a structured framework for **collecting, parsing, class
 ├── docs/
 │   ├── architecture/
 │   │   ├── VLK-001-GLICE-0.1-UNIFIED-ARCHITECTURE.md
-│   │   └── THH-LEGAL-INTELLIGENCE-ARCHITECTURE.md
+│   │   ├── THH-LEGAL-INTELLIGENCE-ARCHITECTURE.md
+│   │   ├── THH-LEGAL-INTELLIGENCE-ARCHITECTURE-VI.md
+│   │   └── THH-LEGAL-INTELLIGENCE-ARCHITECTURE-EN.md
 │   ├── reference/
 │   │   └── THH-Legal-Reference-Intelligence-System.md
 │   ├── demos/
@@ -58,6 +62,7 @@ This project establishes a structured framework for **collecting, parsing, class
 │   ├── Executive-Summary.pdf
 │   ├── LEGAL-KNOWLEDGE-001-Legal-Framework-and-IT-Applications.docx
 │   ├── Volume-01-Articles-1-157-Civil-Law-Foundations-and-IT-Applications.docx
+│   ├── Tai-Viet-Nam-Nguon-Tra-Cuu-Phap-Luat.pdf
 │   └── Distribution-Lawyer-System-Normative-Hierarchy-Taxonomy.pdf
 └── assets/
     ├── diagrams/
